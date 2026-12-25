@@ -1,0 +1,15 @@
+.tmdb-credit {
+  color: #a7a89d;
+  font-size: 0.7rem;
+  line-height: 1.5;
+  margin-top: 48px;
+}
+
+.tmdb-credit img {
+  display: block;
+  max-width: 80px;
+}
+
+.tmdb-credit p {
+  margin: 8px 0 0;
+}

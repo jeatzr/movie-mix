@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId}/watchlist/{titleId} {
+      allow read, delete: if request.auth != null && request.auth.uid == userId;
+      allow create, update: if request.auth != null
+        && request.auth.uid == userId
+        && request.resource.data.keys().hasOnly(['tmdbId', 'type', 'date'])
+        && request.resource.data.keys().hasAll(['tmdbId', 'type', 'date'])
+        && request.resource.data.tmdbId is int
+        && request.resource.data.tmdbId > 0
+        && request.resource.data.type in ['movie', 'tv']
+        && titleId == request.resource.data.type + '_' + string(request.resource.data.tmdbId)
+        && request.resource.data.date == request.time;
+    }
+  }
+}

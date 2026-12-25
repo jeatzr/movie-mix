@@ -1,0 +1,192 @@
+.login-page {
+  align-items: center;
+  display: grid;
+  gap: 52px;
+  margin: auto;
+  max-width: 1440px;
+  padding: 60px 24px;
+  width: 100%;
+}
+
+.login-page__content {
+  max-width: 610px;
+}
+
+.login-page__eyebrow {
+  align-items: center;
+  color: #c9d995;
+  display: flex;
+  font-size: 0.65rem;
+  font-weight: 800;
+  gap: 10px;
+  letter-spacing: 0.16em;
+  margin: 0 0 26px;
+}
+
+.login-page__eyebrow span {
+  background: #e8fa7a;
+  border-radius: 50%;
+  height: 7px;
+  width: 7px;
+}
+
+.login-page__title {
+  font-size: clamp(3.2rem, 11vw, 6.4rem);
+  font-weight: 750;
+  letter-spacing: -0.075em;
+  line-height: 1.02;
+  margin: 0;
+}
+
+.login-page__title em, .login-page__ticket-title em {
+  color: #e8fa7a;
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+.login-page__description {
+  color: #a7a89d;
+  font-size: 1rem;
+  line-height: 1.8;
+  margin: 27px 0 0;
+  max-width: 440px;
+}
+
+.login-page__action {
+  margin-top: 36px;
+}
+
+.login-page__action .button {
+  width: 100%;
+}
+
+.login-page__hint, .login-page__status {
+  color: #a7a89d;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  margin: 14px 0;
+}
+
+.login-page__welcome {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.login-page__error {
+  color: #ffb1a7;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  max-width: 430px;
+}
+
+.login-page__art {
+  background: #262a1b;
+  border: 1px solid #3c422d;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  min-height: 380px;
+  overflow: hidden;
+  padding: 20px;
+  position: relative;
+}
+
+.login-page__art::before {
+  background: radial-gradient(circle, #687748 0%, transparent 65%);
+  content: "";
+  inset: -20%;
+  opacity: 0.5;
+  position: absolute;
+}
+
+.login-page__art-top, .login-page__art-bottom {
+  color: #b6c09c;
+  display: flex;
+  font-size: 0.55rem;
+  font-weight: 800;
+  justify-content: space-between;
+  letter-spacing: 0.12em;
+  position: relative;
+}
+
+.login-page__art-top span:last-child {
+  color: #e8fa7a;
+  font-size: 1.5rem;
+  line-height: 0.7;
+}
+
+.login-page__ticket {
+  background: #141711;
+  border: 1px solid #697356;
+  border-radius: 8px;
+  box-shadow: 0 25px 55px #0006;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  margin: 40px auto;
+  max-width: 280px;
+  padding: 22px;
+  position: relative;
+  transform: rotate(-5deg);
+  width: 75%;
+}
+
+.login-page__ticket-label, .login-page__ticket-bottom {
+  color: #a1ae8d;
+  font-size: 0.5rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.login-page__ticket-icon {
+  align-items: center;
+  border: 1px solid #e8fa7a;
+  border-radius: 50%;
+  color: #e8fa7a;
+  display: flex;
+  font-size: 1.1rem;
+  height: 55px;
+  justify-content: center;
+  margin: auto 0;
+  padding-left: 4px;
+  width: 55px;
+}
+
+.login-page__ticket-title {
+  font-size: clamp(1.7rem, 5vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  line-height: 1.05;
+  margin-bottom: 22px;
+}
+
+.login-page__ticket-bottom {
+  border-top: 1px dashed #59634a;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 15px;
+}
+
+@media (min-width: 768px) {
+  .login-page {
+    gap: 6%;
+    grid-template-columns: 1.05fr 0.95fr;
+    padding: 60px 6%;
+  }
+
+  .login-page__action .button {
+    width: auto;
+  }
+
+  .login-page__art {
+    min-height: 540px;
+    padding: 26px;
+  }
+
+  .login-page__ticket {
+    margin: 70px auto;
+    max-width: 330px;
+    padding: 28px;
+  }
+}

@@ -1,0 +1,48 @@
+.auth-page {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  padding-bottom: 75px;
+  width: 100%;
+}
+
+.auth-page__content {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 24px 48px;
+}
+
+.auth-page__account {
+  align-items: center;
+  color: #a7a89d;
+  display: flex;
+  font-size: 0.8rem;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-bottom: 36px;
+}
+
+.auth-page__account span {
+  overflow-wrap: anywhere;
+}
+
+.auth-page__account .button {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  min-height: 38px;
+  padding: 8px 12px;
+}
+
+.auth-page__error {
+  color: #ffb1a7;
+}
+
+@media (min-width: 768px) {
+  .auth-page {
+    padding-bottom: 0;
+  }
+
+  .auth-page__content {
+    padding: 16px 5% 64px;
+  }
+}
