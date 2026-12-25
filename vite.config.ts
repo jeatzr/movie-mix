@@ -9,5 +9,8 @@ const base = isGitHubPagesBuild && repository.toLowerCase() !== `${owner.toLower
 
 export default defineConfig({
   base,
+  build: {
+    outDir: 'docs',
+  },
   plugins: [react()],
 })

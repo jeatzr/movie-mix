@@ -21,7 +21,7 @@ Watchlists store only title identifiers and the date added in Firestore. Titles 
 
 ## GitHub Pages
 
-The workflow in `.github/workflows/deploy.yml` deploys the `main` branch to GitHub Pages. It automatically sets the base path for a project site or a user site. The generated `404.html` allows client-side routes to load on refresh.
+The workflow in `.github/workflows/deploy.yml` builds the site into `docs/` and deploys that directory to GitHub Pages as an Actions artifact. The generated directory is ignored by Git and is not served directly from the repository branch. The workflow automatically sets the base path for a project site or a user site. The generated `404.html` allows client-side routes to load on refresh.
 
 1. Create a GitHub repository and push the project to its `main` branch. Do not commit `.env.local` or `src/services/moviedb.rest`, which may contain credentials.
 2. In the repository settings, under Secrets and variables > Actions, add repository secrets named `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`, `VITE_FIREBASE_APP_ID` and `VITE_TMDB_TOKEN`, using the corresponding local values.
